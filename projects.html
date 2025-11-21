@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projects | JunHyeok Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="navbar">
+        <a class="logo" href="index.html" aria-label="Go to home"
+          >&lt; portfolio &gt;</a
+        >
+        <nav aria-label="Primary">
+          <a href="skills.html">Skills</a>
+          <a href="work.html">Work Experiences</a>
+          <a href="projects.html" class="active">Projects</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="menu-button" aria-label="메뉴 열기">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <button class="theme-toggle" aria-label="테마 전환" data-theme-icon>
+            🌞
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="page-section">
+        <p class="eyebrow">Selected Work</p>
+        <h2>Projects</h2>
+        <div class="card-grid">
+          <article class="info-card">
+            <h3>Insight Dashboard</h3>
+            <p>
+              대시보드 전반을 React + D3로 구현하고, Flask 기반 API로 데이터를
+              집계해 실시간 KPI를 시각화했습니다.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Smart Alerting</h3>
+            <p>
+              이상 탐지 모델을 이용해 서버 이벤트를 자동으로 감지하고, 슬랙
+              봇으로 팀에 알람을 전송했습니다.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Learning Mate</h3>
+            <p>
+              학생들의 학습 패턴을 분석해 맞춤 피드백을 제공하는 모바일 앱
+              프로토타입을 제작했습니다.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
+
+
+
